@@ -1,0 +1,50 @@
+[
+  {
+    "registrationNumber": "40203802910",
+    "name": "SIA \"Baltic Medical Properties\"",
+    "legalForm": "SIA",
+    "legalFormName": "Sabiedrība ar ierobežotu atbildību",
+    "legalFormEnglish": "limited liability company",
+    "registeredDate": "2026-11-30",
+    "register": "Komercreģistrs",
+    "status": "active",
+    "terminatedDate": null,
+    "address": "Rīga, Grēdu iela 4A",
+    "postcode": "LV-1019",
+    "city": "Rīga",
+    "municipality": null,
+    "url": "https://info.ur.gov.lv/#/legal-entity/40203802910"
+  },
+  {
+    "registrationNumber": "40203802925",
+    "name": "SIA \"Prime Horizon Projects\"",
+    "legalForm": "SIA",
+    "legalFormName": "Sabiedrība ar ierobežotu atbildību",
+    "legalFormEnglish": "limited liability company",
+    "registeredDate": "2026-11-30",
+    "register": "Komercreģistrs",
+    "status": "active",
+    "terminatedDate": null,
+    "address": "Valmieras nov., Valmieras pag., Valmiermuiža, Hallartes iela 1",
+    "postcode": "LV-4219",
+    "city": "Valmiermuiža",
+    "municipality": "Valmieras nov.",
+    "url": "https://info.ur.gov.lv/#/legal-entity/40203802925"
+  },
+  {
+    "registrationNumber": "40203802588",
+    "name": "SIA \"Position Line\"",
+    "legalForm": "SIA",
+    "legalFormName": "Sabiedrība ar ierobežotu atbildību",
+    "legalFormEnglish": "limited liability company",
+    "registeredDate": "2026-11-30",
+    "register": "Komercreģistrs",
+    "status": "active",
+    "terminatedDate": null,
+    "address": "Cēsu nov., Līgatnes pag., Augšlīgatne, \"Cīlīši 3\"",
+    "postcode": "LV-4108",
+    "city": "Augšlīgatne",
+    "municipality": "Cēsu nov.",
+    "url": "https://info.ur.gov.lv/#/legal-entity/40203802588"
+  }
+]
